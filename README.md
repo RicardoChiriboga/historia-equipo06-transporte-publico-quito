@@ -18,3 +18,5 @@
 **Dependencia de la red alimentadora:** El bus alimentador sostiene el mayor volumen de movilidad (+161 000 pasajeros), operando bajo alta presión mientras los sistemas troncales (Bus, Ecovía y Trolebús) mantienen una demanda mucho menor (~58 000 a 63 000 pasajeros).
 
 **Historia en Tableau:** https://public.tableau.com/views/Historia_equipo06_transporte/Historia2?:language=es-ES&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+
+**Dashboard con IA:** https://ricardochiriboga.github.io/historia-equipo06-transporte-publico-quito/
