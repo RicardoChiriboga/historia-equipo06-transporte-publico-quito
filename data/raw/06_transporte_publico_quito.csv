@@ -1,0 +1,610 @@
+id_registro,fecha,hora,tipo_dia,sistema,ruta,pasajeros,tiempo_espera_min,retraso_min,incidentes
+T00147,2026-09-04,16,Laborable,Bus urbano,Centro histórico,445,8.0,2.2,0
+T00364,2026-09-10,19,Laborable,bus urbano,Centro histórico,903,12.3,,0
+T00822,2026-09-24,12,Laborable,Metro,Quitumbe-Labrador,839,10.1,3.8,0
+T00276,2026-09-08,13,Laborable,Trolebús,Sur-Norte,529,9.1,0,0
+T00727,21/09/2026,15,Laborable,Ecovía,Oriental,367,9.0,2.0,1
+T00433,2026-09-13,9,Fin de semana,Trolebús,Sur-Norte,173,7.6,1.7,0
+T00035,2026-09-01,22,Laborable,Trolebús,Sur-Norte,384,10.4,1.3,0
+T01042,2026-09-30,11,Laborable,Bus alimentador,Valle de los Chillos,367,6.7,0,0
+T00945,2026-09-28,6,Laborable,Bus alimentador,Valle de los Chillos,1198,17.4,3.4,0
+T01000,2026-09-29,12,Laborable,Bus alimentador,Valle de los Chillos,399,4.6,0.9,0
+T00631,2026-09-18,14,Laborable,Bus urbano,Centro histórico,525,6.4,1.1,0
+T00269,2026-09-08,10,Laborable,Bus alimentador,Valle de los Chillos,467,8.8,3.0,0
+T00058,2026-09-02,13,Laborable,Ecovía,Oriental,579,1,,0
+T00204,2026-09-06,14, Fin de semana,Metro,Quitumbe-Labrador,569,7.8,0.4,0
+T00710,2026-09-21,7,Laborable,Ecovía,Oriental,1031,16.6,7.8,0
+T00837,2026-09-24,18,Laborable,Bus urbano,Centro histórico,786,11.5,3.8,2
+T00734,2026-09-21,18,Laborable,Bus alimentador,Valle de los Chillos,943,10.2,,0
+T00852,2026-09-25,7,Laborable,Ecovía,Oriental,999,6.7,3.1,0
+T00006,2026-09-01,8,Laborable,Bus urbano,Centro histórico,938,10.5,4.9,0
+T00510,2026-09-15,11,Laborable,Ecovía,Oriental,543,7.7,3.8,0
+T00254,2026-09-08,5,Laborable,Ecovía,Oriental,225,9.0,2.3,0
+T00207,2026-09-06,16,Fin de semana,Ecovía,Oriental,283,6.3,0,0
+T00124,2026-09-04,5,Laborable,Trolebús,Sur-Norte,412,9.5,4.2,0
+T00143,2026-09-04,13,Laborable,Bus urbano,Centro histórico,641,8.1,1.1,0
+T00603,2026-09-17,16,LABORABLE,Trolebús,Sur-Norte,398,4.8,2.6,0
+T00407,2026-09-12,9,Fin de semana,Metro,Quitumbe-Labrador,680,10.5,0.9,1
+T00602,2026-09-17,15,Laborable,Bus urbano,Centro histórico,394,10.5,0,0
+T00589,2026-09-17,9,Laborable,Bus alimentador,Valle de los Chillos,381,9.7,0,2
+T00743,2026-09-21,22,Laborable,Bus alimentador,Valle de los Chillos,506,7.3,1.2,0
+T00661,2026-09-19,12,Fin de semana,Bus alimentador,Valle de los Chillos,204,6.0,0,0
+T01031,2026-09-30,8,Laborable,Trolebús,Sur-Norte,1109,8.0,4.1,0
+T00198,2026-09-06,11,Fin de semana,Bus urbano,Centro histórico,164,4.2,0,0
+T00658,2026-09-19,11,Fin de semana,Metro,Quitumbe-Labrador,534,14.8,3.7,0
+T00580,2026-09-17,6,Laborable,Bus urbano,Centro histórico,945,13.3,5.5,0
+T00493,2026-09-14,19,Laborable,Metro,Quitumbe-Labrador,1935,15.6,2.3,0
+T00790,2026-09-23,14,Laborable,Ecovía,Oriental,503,5.0,1.2,0
+T00372,2026-09-11,5,Laborable,Bus urbano,Centro histórico,513,7.9,2.0,0
+T00210,2026-09-06,18,Fin de semana,Metro,Quitumbe-Labrador,1077,15.9,6.1,0
+T00051,2026-09-02,9,Laborable,Bus urbano,Centro histórico,593,5.5,0.5,0
+T00467,2026-09-14,7,Laborable,Ecovía,Oriental,1115,15.1,7.0,0
+T00277,2026-09-08,13,Laborable,Metro,Quitumbe-Labrador,849,1,0,0
+T00203,2026-09-06,13,Fin de semana,Metro,Quitumbe-Labrador,367,8.4,2.1,0
+T01040,2026-09-30,10,Laborable,Bus urbano,Centro histórico,486,8.8,3.4,0
+T00208,2026-09-06,17,Fin de semana,Metro,Quitumbe-Labrador,991,6.1,2.2,0
+T00711,2026-09-21,7,Laborable,Bus alimentador,Valle de los Chillos,1162,13.1,4.4,1
+T00177,2026-09-05,15,Fin de semana,Bus alimentador,Valle de los Chillos,350,9.6,0,0
+T00754,2026-09-22,12,Laborable,Trolebús,Sur-Norte,526,10.2,0,0
+T00621,2026-09-18,8,Laborable,Bus urbano,Centro histórico,928,14.9,3.7,0
+T00738,2026-09-21,19,Laborable,Bus alimentador,Valle de los Chillos,971,10.7,3.8,0
+T00628,2026-09-18,13,Laborable,Metro,Quitumbe-Labrador,1004,12.0,0,0
+T00027,2026-09-01,19,Laborable,Metro,Quitumbe-Labrador,2094,8.1,1.3,0
+T00263,2026-09-08,7,Laborable,Bus alimentador,Valle de los Chillos,1034,13.9,2.4,0
+T01057,2026-09-30,19,Laborable,Metro,Quitumbe-Labrador,1923,15.1,4.8,0
+T00439,2026-09-13,11,Fin de semana,Bus alimentador,Valle de los Chillos,310,7.0,4.0,1
+T00999,2026-09-29,12,Laborable,Metro,Quitumbe-Labrador,904,8.7,2.6,0
+T00756,2026-09-22,12,Laborable,Bus alimentador,Valle de los Chillos,517,3.7,4.6,0
+T00118,2026-09-03,20,Laborable,Ecovía,Oriental,531,7.1,3.9,0
+T00055,2026-09-02,11,Laborable,Bus alimentador,Valle de los Chillos,344,5.5,2.7,1
+T00327,2026-09-09,21,Laborable,Metro,Quitumbe-Labrador,872,5.2,2.3,0
+T01001,2026-09-29,13,Laborable,Trolebús,Sur-Norte,434,4.5,1.7,1
+T00895,2026-09-26,14,Fin de semana,bus urbano,Centro histórico,168,9.5,2.6,0
+T00827,2026-09-24,14,Laborable,Trolebús,Sur-Norte,538,8.5,1.3,0
+T00047,2026-09-02,8,Laborable,Ecovía,Oriental,835,13.8,5.4,0
+T00019,2026-09-01,16,Laborable,Ecovía,Oriental,517,7.7,3.1,0
+T00861,2026-09-25,12,Laborable,Bus alimentador,Valle de los Chillos,516,8.3,2.3,0
+T00911,2026-09-27,5,Fin de semana,Bus alimentador,Valle de los Chillos,279,6.3,1.3,0
+T00023,2026-09-01,17,Laborable,Metro,Quitumbe-Labrador,1702,13.5,2.2,0
+T00305,2026-09-09,11,Laborable,Ecovía,Oriental,436,7.5,0,0
+T00390,2026-09-11,18,Laborable,Trolebús,Sur-Norte,991,13.9,7.8,0
+T01061,2026-09-30,22,Laborable,Bus alimentador,Valle de los Chillos,446,5.7,3.9,0
+T00512,2026-09-15,11,Laborable,Bus urbano,Centro histórico,552,10.9,0.1,0
+T00997,2026-09-29,11,Laborable,Bus alimentador,Valle de los Chillos,424,6.4,1.4,0
+T00974,2026-09-28,19,Laborable,Ecovía,Oriental,993,9.4,4.0,0
+T00528,2026-09-15,20,Laborable,Bus urbano,Centro histórico,409,5.1,0.4,0
+T00123,2026-09-03,22,Laborable,Bus alimentador,Valle de los Chillos,440,14.0,2.1,0
+T01021,2026-09-29,21,Laborable,Metro,Quitumbe-Labrador,925,6.6,4.2,0
+T00771,2026-09-23,5,Laborable,Bus urbano,Centro histórico,464,5.9,2.3,0
+T00402,2026-09-12,6,Fin de semana,Bus alimentador,Valle de los Chillos,534,12.4,2.7,0
+T00474,2026-09-14,10,Laborable,Metro,Quitumbe-Labrador,1005,3.5,0.8,0
+T00778,2026-09-23,10,Laborable,Trolebús,Sur-Norte,525,10.5,1.5,1
+T00530,2026-09-15,21,Laborable,Bus urbano,Centro histórico,330,7.3,3.2,0
+T00614,2026-09-17,21,Laborable,Ecovía,Oriental,632,6.5,0,1
+T00703,2026-09-20,21,Fin de semana,Trolebús,Sur-Norte,366,5.3,4.6,0
+T00400,2026-09-12,6,Fin de semana,Ecovía,Oriental,495,11.1,5.0,2
+T00526,2026-09-15,19,Laborable,Metro,Quitumbe-Labrador,2171,14.9,2.7,0
+T01007,2026-09-29,14,Laborable,Bus urbano,Centro histórico,344,5.1,1.6,0
+T00419,2026-09-12,17,Fin de semana,Trolebús,Sur-Norte,681,11.5,7.8,0
+T00597,2026-09-17,14,Laborable,Ecovía,Oriental,470,5.9,4.6,0
+T00728,2026-09-21,16,Laborable,Ecovía,Oriental,516,6.0,0,0
+T00085,2026-09-03,7,Laborable,Bus urbano,Centro histórico,842,9.7,2.6,0
+T00094,2026-09-03,10,Laborable,Bus alimentador,Valle de los Chillos,467,8.9,2.6,0
+T00091,2026-09-03,10,Laborable,Trolebús,Sur-Norte,502,6.8,3.1,0
+T00262,2026-09-08,7,Laborable,Metro,Quitumbe-Labrador,2025,12.8,6.3,0
+T00045,2026-09-02,7,Laborable,Bus urbano,Centro histórico,919,10.6,4.5,0
+T00639,2026-09-18,19,Laborable,Metro,Quitumbe-Labrador,2006,"13,6",5.2,0
+T00927,2026-09-27,16,Fin de semana,Ecovía,Oriental,338,6.6,0.3,0
+T00135,2026-09-04,11,Laborable,Ecovía,Oriental,230,1.2,3.7,0
+T00712,2026-09-21,7,Laborable,Bus urbano,Centro histórico,793,17.6,8.6,0
+T00039,2026-09-02,6,Laborable,Ecovía,Oriental,1039,15.5,5.6,1
+T00012,2026-09-01,12,Laborable,Trolebús,Sur-Norte,504,3.5,,0
+T00977,2026-09-28,20,Laborable,Trolebús,Sur-Norte,460,8.4,0,0
+T00949,2026-09-28,8,Laborable,Trolebús,Sur-Norte,1054,10.0,2.4,1
+T00265,2026-09-08,8,Laborable,,Valle de los Chillos,1064,11.1,3.8,0
+T00427,2026-09-13,5,Fin de semana,,Oriental,203,2.6,4.8,0
+T00295,2026-09-09,6,Laborable,Ecovía,Oriental,1016,11.7,6.2,0
+T00268,2026-09-08,10,Laborable,Metro,Quitumbe-Labrador,819,5.9,0,0
+T00368,2026-09-10,21,Laborable,Bus alimentador,Valle de los Chillos,460,9.7,3.9,0
+T00989,2026-09-29,8,Laborable,Ecovía,Oriental,1021,6.8,2.7,0
+T00064,2026-09-02,15,Laborable,Bus urbano,Centro histórico,595,5.3,1.6,0
+T00169,2026-09-05,13,Fin de semana,Trolebús,Sur-Norte,257,9.9,2.3,0
+T00636,2026-09-18,17,Laborable,Ecovía,Oriental,980,14.1,2.2,0
+T00787,2026-09-23,13,Laborable,Metro,Quitumbe-Labrador,907,5.8,0.4,0
+T00111,2026-09-03,16,Laborable,Trolebús,Sur-Norte,415,12.8,1.8,0
+T00077,2026-09-03,5,Laborable,Metro,Quitumbe-Labrador,740,8.9,,1
+T00992,2026-09-29,8,Laborable,Bus urbano,Centro histórico,1091,7.0,0,0
+T01018,2026-09-29,19,Laborable,,Oriental,1067,18.6,4.5,0
+T00692,2026-09-20,15,Fin de semana,Ecovía,Oriental,204,4.8,0.6,0
+T00483,2026-09-14,15,Laborable,Ecovía,Oriental,478,8.5,3.7,0
+T00994,29/09/2026,10,Laborable,Bus alimentador,Valle de los Chillos,480,12.3,1.2,0
+T01010,2026-09-29,16,Laborable,Trolebús,Sur-Norte,579,11.8,0.9,0
+T00170,2026-09-05,13,Fin de semana,Ecovía,Oriental,194,3.9,4.5,1
+T00107,2026-09-03,15,Laborable,Trolebús,Sur-Norte,418,2.8,0,0
+T00630,2026-09-18,14,Laborable,Ecovía,Oriental,375,7.8,0,0
+T00789,2026-09-23,14,Laborable,Trolebús,Sur-Norte,325,10.9,1.4,0
+T00843,2026-09-24,21,Laborable,Metro,Quitumbe-Labrador,914,11.2,2.1,0
+T00441,2026-09-13,12,Fin de semana,Metro,Quitumbe-Labrador,638,9.2,1.7,0
+T00573,2026-09-16,20,Laborable,Bus alimentador,Valle de los Chillos,371,4.6,0.4,0
+T00290,2026-09-08,21,Laborable,Bus alimentador,Valle de los Chillos,396,3.4,6.3,0
+T00718,2026-09-21,10,Laborable,Metro,Quitumbe-Labrador,1047,7.7,0,1
+T00865,2026-09-25,17,Laborable,Metro,Quitumbe-Labrador,1991,13.5,4.8,0
+T00082,2026-09-03,6,Laborable,Bus urbano,Centro histórico,994,12.3,7.6,0
+T00098,2026-09-03,11,Laborable,Bus urbano,Centro histórico,230,11.0,1.9,0
+T00601,2026-09-17,15,Laborable,Metro,Quitumbe-Labrador,1064,4.0,1.8,0
+T00991,2026-09-29,8,Laborable,Bus alimentador,Valle de los Chillos,1098,15.4,6.5,0
+T00325,2026-09-09,21,Laborable,Trolebús,Sur-Norte,399,4.7,5.9,1
+T00869,2026-09-25,19,Laborable,Metro,Quitumbe-Labrador,1865,14.5,5.4,1
+T00522,2026-09-15,16,Laborable, Bus urbano,Centro histórico,408,12.9,0.7,0
+T00910,2026-09-27,5,Fin de semana,Metro,Quitumbe-Labrador,495,6.9,0.2,0
+T00549,2026-09-16,12,Laborable,trolebús,Sur-Norte,495,11.0,0,0
+T00760,2026-09-22,15,Laborable,Metro,Quitumbe-Labrador,895,5.4,0,0
+T00971,2026-09-28,18,Laborable,Metro,Quitumbe-Labrador,2051,8.6,3.9,0
+T00408,2026-09-12,9,Fin de semana,Bus alimentador,Valle de los Chillos,423,3.5,1.6,0
+T00924,2026-09-27,15,Fin de semana,Metro,Quitumbe-Labrador,494,6.5,2.7,0
+T01026,2026-09-30,5,Laborable,Ecovía,Oriental,499,"3,3",2.1,0
+T00641,2026-09-18,20,Laborable,Metro,Quitumbe-Labrador,873,3.7,0,0
+T00213,2026-09-06,20,Fin de semana,Metro,Quitumbe-Labrador,459,6.3,1.4,0
+T00928,2026-09-27,17,Fin de semana,Ecovía,Oriental,693,10.1,2.7,0
+T00618,2026-09-18,6,Laborable,Trolebús,Sur-Norte,813,14.3,8.1,0
+T00588,2026-09-17,9,Laborable,Metro,Quitumbe-Labrador,1043,3.7,9.2,0
+T00499,2026-09-15,5,Laborable,Bus alimentador,Valle de los Chillos,487,3.5,3.0,0
+T00497,2026-09-14,21,Laborable,Metro,Quitumbe-Labrador,955,6.3,0.8,0
+T01053,2026-09-30,17,Laborable,Bus alimentador,Valle de los Chillos,940,9.6,3.0,1
+T00815,2026-09-24,10,Laborable,Bus alimentador,Valle de los Chillos,551,5.5,1.2,0
+T00152,2026-09-04,20,Laborable,Trolebús,Sur-Norte,322,2.6,1.9,0
+T00283,2026-09-08,17,Laborable,Bus urbano,Centro histórico,910,14.5,2.6,0
+T00009,2026-09-01,10,Laborable,Metro,Quitumbe-Labrador,926,5.0,3.9,0
+T00719,2026-09-21,10,Laborable,Bus alimentador,Valle de los Chillos,437,2.7,3.5,0
+T00810,2026-09-24,9,Laborable,Ecovía,Oriental,390,9.5,2.8,0
+T00535,2026-09-16,5,Laborable,Bus urbano,Centro histórico,376,5.3,1.3,0
+T00105,2026-09-03,13,Laborable,Bus urbano,Centro histórico,355,4.0,0,1
+T00249,2026-09-07,21,Laborable,Ecovía,Oriental,503,8.8,2.4,0
+T01035,2026-09-30,9,LABORABLE,,Sur-Norte,227,8.9,0.5,0
+T00660,2026-09-19,12,Fin de semana,Metro,Quitumbe-Labrador,407,4.5,3.3,0
+T00596,2026-09-17,12, Laborable,Metro,Quitumbe-Labrador,926,9.4,0.2,0
+T00509,2026-09-15,10,Laborable,Bus urbano,Centro histórico,436,9.8,1.5,0
+T00119,2026-09-03,20,Laborable,Bus alimentador,Valle de los Chillos,373,6.6,1.3,0
+T00715,2026-09-21,9,Laborable,Bus alimentador,Valle de los Chillos,462,5.6,0.0,0
+T00031,2026-09-01,20,Laborable,Metro,Quitumbe-Labrador,846,8.9,2.1,0
+T00088,2026-09-03,8,Laborable,Bus urbano,Centro histórico,1111,12.0,4.3,0
+T00574,2026-09-16,21,laborable,Trolebús,Sur-Norte,349,6.5,4.1,1
+T00612,2026-09-17,20,Laborable,Trolebús,Sur-Norte,416,5.3,0,0
+T00811,2026-09-24,9, Laborable,Metro,Quitumbe-Labrador,850,8.9,0,1
+T00619,2026-09-18,6,Laborable,Bus urbano,Centro histórico,,16.0,3.3,1
+T00425,2026-09-12,21,Fin de semana,Bus urbano,Centro histórico,153,5.8,1.7,0
+T00504,2026-09-15,9,Laborable,Metro,Quitumbe-Labrador,895,10.5,1.2,0
+T00964,2026-09-28,15,Laborable,Metro,Quitumbe-Labrador,865,4.2,1.6,1
+T00934,2026-09-27,19,Fin de semana,Bus alimentador,Valle de los Chillos,511,12.3,4.4,0
+T00446,2026-09-13,14,Fin de semana,Ecovía,Oriental,92,4.0,0,0
+T00551,2026-09-16,12,Laborable,Metro,Quitumbe-Labrador,1147,10.4,0,0
+T00502,2026-09-15,7,Laborable,Trolebús,Sur-Norte,,17.4,0.3,0
+T00293,2026-09-08,22,Laborable,Metro,Quitumbe-Labrador,927,4.2,0.3,0
+T00906,2026-09-26,21,Fin de semana,Bus urbano,Centro histórico,167,7.1,2.7,0
+T00292,2026-09-08,22,Laborable,Ecovía,Oriental,391,7.4,5.1,0
+T00550,2026-09-16,12,Laborable,Ecovía,Oriental,307,8.1,3.0,0
+T00537,2026-09-16,8,Laborable,Ecovía,Oriental,925,12.4,6.8,0
+T00355,2026-09-10,15,Laborable,Ecovía,Oriental,569,8.8,0,0
+T00494,2026-09-14,19,Laborable,Bus alimentador,Valle de los Chillos,918,12.0,4.0,0
+T00378,2026-09-11,10,Laborable,Bus urbano,Centro histórico,408,3.5,6.5,0
+T00300,2026-09-09,9,Laborable,Trolebús,Sur-Norte,555,5.1,2.8,0
+T00640,2026-09-18,20,Laborable,Ecovía,Oriental,397,6.0,0.8,0
+T01005,2026-09-29,13,Laborable,Bus urbano,Centro histórico,,12.2,0,0
+T00076,2026-09-02,22,Laborable,Bus urbano,Centro histórico,511,8.9,0,0
+T00379,2026-09-11,12,Laborable,Trolebús,Sur-Norte,375,6.0,1.9,0
+T00996,2026-09-29,11,Laborable,Ecovía,Oriental,407,11.7,0,0
+T00436,2026-09-13,10,Fin de semana,Bus urbano,Centro histórico,179,4.4,1.4,0
+T00259,2026-09-08,6,Laborable,Bus alimentador,Valle de los Chillos,1028,10.0,2.8,0
+T00798,23/09/2026,19,Laborable,Metro,Quitumbe-Labrador,1988,12.9,4.1,0
+T00678,2026-09-19,20,Fin de semana,Metro,Quitumbe-Labrador,531,11.3,1.1,0
+T01056,2026-09-30,18,Laborable,Bus urbano,Centro histórico,982,12.6,0.8,0
+T00875,2026-09-26,5,Fin de semana,Trolebús,Sur-Norte,183,4.7,1.1,0
+T00659,2026-09-19,11,Fin de semana,Bus alimentador,Valle de los Chillos,138,7.6,2.2,0
+T00043,2026-09-02,7,Laborable,Metro,Quitumbe-Labrador,2013,13.1,8.5,0
+T00011,2026-09-01,11,Laborable,Bus urbano,Centro histórico,475,8.5,3.7,1
+T00599,2026-09-17,14,Laborable,Bus alimentador,Valle de los Chillos,437,15.1,0,0
+T00677,2026-09-19,19,Fin de semana,Metro,Quitumbe-Labrador,1116,13.0,3.4,0
+T00362,2026-09-10,19,Laborable,Ecovía,Oriental,897,9.8,3.7,0
+T00481,2026-09-14,14,Laborable,Ecovía,Oriental,308,9.2,4.1,0
+T00965,2026-09-28,16,Laborable,Ecovía,Oriental,411,12.0,2.4,0
+T00291,2026-09-08,21,Laborable,Bus urbano,Centro histórico,419,5.5,2.7,0
+T01044,2026-09-30,12,Laborable,Bus urbano,Centro histórico,467,3.8,0,1
+T00626,2026-09-18,11,Laborable,Metro,Quitumbe-Labrador,917,5.0,0,0
+T00679,2026-09-19,22,Fin de semana,Trolebús,Sur-Norte,363,14.1,0,1
+T00671,2026-09-19,15,Fin de semana,Bus urbano,Centro histórico,212,7.8,5.0,0
+T01058,2026-09-30,21,Laborable,Ecovía,Oriental,395,1,1.2,0
+T00168,2026-09-05,12,Fin de semana,Bus alimentador,Valle de los Chillos,181,4.1,0,0
+T00538,2026-09-16,8,Laborable,Metro,Quitumbe-Labrador,1926,15.2,1.5,1
+T00381,2026-09-11,13,Laborable,Ecovía,Oriental,492,4.1,0,1
+T00431,2026-09-13,7,Fin de semana, Bus urbano,Centro histórico,465,9.3,3.1,0
+T00159,2026-09-04,22,Laborable,Bus alimentador,Valle de los Chillos,488,6.1,6.8,0
+T00700,2026-09-20,18,Fin de semana,Metro,Quitumbe-Labrador,1209,10.5,7.8,0
+T00307,2026-09-09,12,Laborable,Metro,Quitumbe-Labrador,1011,"12,1",0.5,0
+T00647,2026-09-19,5,Fin de semana,Bus urbano,Centro histórico,182,6.8,2.3,0
+T00104,2026-09-03,13,Laborable,Bus alimentador,Valle de los Chillos,372,5.5,0,0
+T00885,2026-09-26,11,Fin de semana,Trolebús,Sur-Norte,258,5.5,1.0,0
+T00246,2026-09-07,20,Laborable,Trolebús,Sur-Norte,416,1.3,0.4,0
+T00059,2026-09-02,13,Laborable,Bus alimentador,Valle de los Chillos,501,12.0,2.7,0
+T00531,2026-09-15,22,Laborable,Trolebús,Sur-Norte,438,4.6,3.1,2
+T00101,2026-09-03,12,Laborable,Bus alimentador,Valle de los Chillos,504,14.8,3.1,1
+T00695,2026-09-20,16,Fin de semana,Bus alimentador,Valle de los Chillos,215,7.1,1.0,0
+T00983,2026-09-29,6,Laborable,Ecovía,Oriental,866,5.5,5.5,0
+T00903,2026-09-26,18,Fin de semana,Ecovía,Oriental,457,20.2,2.3,0
+T00777,2026-09-23,9,Laborable,Bus alimentador,Valle de los Chillos,377,16.6,0,0
+T00376,2026-09-11,10,Laborable,Ecovía,Oriental,475,6.3,0,0
+T00788,2026-09-23,13,Laborable,Bus alimentador,Valle de los Chillos,520,6.3,1.6,0
+T00620,2026-09-18,7,Laborable,Metro,Quitumbe-Labrador,1993,14.8,7.6,0
+T00689,2026-09-20,12,Fin de semana,Bus urbano,Centro histórico,283,3.7,2.0,0
+T00882,2026-09-26,9,Fin de semana,Ecovía,Oriental,200,9.6,2.1,2
+T00480,2026-09-14,13,Laborable,Bus urbano,Centro histórico,518,4.8,4.8,0
+T00409,2026-09-12,10,Fin de semana,Ecovía,Oriental,282,6.3,1.9,0
+T00633,2026-09-18,15,Laborable,,Centro histórico,319,5.0,2.0,0
+T00511,2026-09-15,11,Laborable,Bus alimentador,Valle de los Chillos,532,9.1,1.8,0
+T00486,2026-09-14,16,Laborable,Bus urbano,Centro histórico,364,3.5,2.5,0
+T00459,2026-09-13,22,Fin de semana,Metro,Quitumbe-Labrador,515,9.3,3.4,0
+T00769,2026-09-22,21,Laborable,Metro,Quitumbe-Labrador,844,9.7,1.7,0
+T00393,2026-09-11,20,Laborable,Bus alimentador,Valle de los Chillos,446,3.5,3.3,0
+T00544,2026-09-16,10,Laborable,Metro,Quitumbe-Labrador,980,10.2,0,0
+T00377,2026-09-11,10,laborable,Bus alimentador,Valle de los Chillos,440,13.4,0,0
+T00466,2026-09-14,6,Laborable,Bus alimentador,Valle de los Chillos,919,7.9,3.9,1
+T00627,2026-09-18,12,Laborable,Bus alimentador,Valle de los Chillos,400,12.1,4.4,0
+T00845,2026-09-24,21,Laborable,Bus urbano,Centro histórico,558,4.7,2.8,1
+T00462,2026-09-14,5,Laborable,Trolebús,Sur-Norte,464,2.8,1.4,0
+T00469,2026-09-14,8,Laborable,Ecovía,Oriental,1067,16.2,5.4,0
+T00070,2026-09-02,19,Laborable,Metro,Quitumbe-Labrador,1904,14.8,6.4,0
+T00241,2026-09-07,15,Laborable,Trolebús,Sur-Norte,427,5.5,4.3,0
+T00680,2026-09-20,5,Fin de semana,Bus urbano,Centro histórico,359,2.6,1.8,0
+T00133,2026-09-04,10,Laborable,Bus alimentador,Valle de los Chillos,389,6.8,1.3,0
+T01039,2026-09-30,10,Laborable,Bus alimentador,Valle de los Chillos,573,10.0,0.4,0
+T00410,2026-09-12,11,Fin de semana,Ecovía,Oriental,59,4.0,3.8,0
+T00440,2026-09-13,12,Fin de semana,Trolebús,Sur-Norte,96,8.1,1.5,0
+T01055,2026-09-30,18,Laborable,Bus alimentador,Valle de los Chillos,1060,10.8,3.6,1
+T00753,2026-09-22,11,Laborable,Bus alimentador,Valle de los Chillos,454,9.1,1.1,1
+T00243,2026-09-07,17,Laborable,Ecovía,Oriental,1117,9.5,4.6,0
+T00132,2026-09-04,9,Laborable,Bus urbano,Centro histórico,454,6.8,2.9,0
+T00037,2026-09-02,5,Laborable,Metro,Quitumbe-Labrador,1091,4.4,3.7,0
+T00800,2026-09-23,20,Laborable,Metro,Quitumbe-Labrador,1025,2.7,0,0
+T00397,2026-09-12,5,Fin de semana,Metro,Quitumbe-Labrador,569,6.6,5.7,0
+T00195,2026-09-06,10,Fin de semana,Metro,Quitumbe-Labrador,677,12.6,0,0
+T01038,2026-09-30,10,Laborable,Metro,Quitumbe-Labrador,850,2.3,0.0,0
+T00772,2026-09-23,6,Laborable,Ecovía,Oriental,1129,4.9,4.1,0
+T00444,2026-09-13,13,Fin de semana,Metro,Quitumbe-Labrador,477,5.4,0,0
+T01047,2026-09-30,14,Laborable,Metro,Quitumbe-Labrador,992,6.9,0.8,0
+T00191,2026-09-06,6,Fin de semana,Ecovía,Oriental,467,15.5,3.2,0
+T00915,2026-09-27,9,Fin de semana,Trolebús,Sur-Norte,220,4.2,1.7,0
+T00653,2026-09-19,9,Fin de semana,Metro,Quitumbe-Labrador,610,3.5,3.3,0
+T01008,2026-09-29,15,Laborable,Ecovía,Oriental,519,8.6,1.7,0
+T00178,2026-09-05,16,Fin de semana,Bus urbano,Centro histórico,30,6.6,0.7,0
+T00418,12/09/2026,15,Fin de semana,Ecovía,Oriental,311,7.1,3.7,0
+T00951,2026-09-28,8,Laborable,Bus urbano,Centro histórico,,9.6,6.5,0
+T00113,2026-09-03,17,Laborable,Bus alimentador,Valle de los Chillos,1024,17.8,2.7,0
+T00864,2026-09-25,15,Laborable,metro,Quitumbe-Labrador,814,4.7,3.0,1
+T00308,2026-09-09,12,Laborable,Bus alimentador,Valle de los Chillos,286,6.3,5.1,1
+T00065,2026-09-02,16,Laborable,Bus alimentador,Valle de los Chillos,524,6.4,6.8,0
+T00543,2026-09-16,10,Laborable,Ecovía,Oriental,466,"5,2",1.9,0
+T00205,2026-09-06,15,Fin de semana,Trolebús,Sur-Norte,269,11.1,0,0
+T00351,2026-09-10,14,Laborable,Ecovía,Oriental,246,7.8,1.3,0
+T00670,2026-09-19,15,Fin de semana,Bus alimentador,Valle de los Chillos,300,7.8,0.7,0
+T00525,2026-09-15,18,Laborable,Bus urbano,Centro histórico,1001,8.8,3.2,0
+T00089,2026-09-03,9,Laborable,Trolebús,Sur-Norte,152,10.5,5.2,0
+T01032,2026-09-30,8,Laborable,Ecovía,Oriental,870,7.1,,0
+T00026,2026-09-01,19,Laborable,Trolebús,Sur-Norte,1029,12.1,6.1,0
+T00075,2026-09-02,22,Laborable,Metro,Quitumbe-Labrador,1011,"4,8",4.1,0
+T00245,2026-09-07,18,Laborable,Bus urbano,Centro histórico,1009,16.8,5.3,0
+T00231,2026-09-07,10,Laborable,Metro,Quitumbe-Labrador,935,9.0,5.2,0
+T00097,2026-09-03,11,Laborable,Bus alimentador,Valle de los Chillos,609,8.5,0,0
+T01037,2026-09-30,10,Laborable,Trolebús,Sur-Norte,324,8.0,1.5,0
+T00726,2026-09-21,13,Laborable,Bus alimentador,Valle de los Chillos,434,6.7,1.0,0
+T00212,2026-09-06,19,Fin de semana,Metro,Quitumbe-Labrador,1201,14.7,6.8,0
+T00211,2026-09-06,18,Fin de semana,Bus urbano,Centro histórico,678,7.8,5.6,0
+T00122,2026-09-03,22,Laborable,,Quitumbe-Labrador,995,5.6,0.9,0
+T00252,2026-09-07,22,Laborable,Trolebús,Sur-Norte,499,11.4,4.5,0
+T00900,2026-09-26,17,Fin de semana,Ecovía,Oriental,556,15.1,2.8,1
+T00360,10/09/2026,18,Laborable,Bus alimentador,Valle de los Chillos,1021,12.0,0,0
+T00479,2026-09-14,13,Laborable,Trolebús,Sur-Norte,356,8.0,3.3,0
+T00166,2026-09-05,11,Fin de semana,Metro,Quitumbe-Labrador,386,9.3,0,0
+T00557,2026-09-16,14,Laborable,Trolebús,Sur-Norte,394,5.1,0.1,0
+T00438,2026-09-13,11,Fin de semana,Ecovía,Oriental,226,6.5,4.4,0
+T00193,2026-09-06,9,Fin de semana,Trolebús,Sur-Norte,418,8.6,1.9,0
+T00248,2026-09-07,21,Laborable,Trolebús,Sur-Norte,495,11.6,0,0
+T00735,2026-09-21,18,Laborable,Bus urbano,Centro histórico,1112,12.2,3.6,0
+T00260,08/09/2026,6,Laborable,Bus urbano,Centro histórico,955,10.5,0.9,0
+T00063,2026-09-02,15,Laborable,Metro,Quitumbe-Labrador,871,6.1,5.3,1
+T00165,2026-09-05,10,Fin de semana,Metro,Quitumbe-Labrador,664,6.7,1.6,0
+T00491,2026-09-14,18,Laborable,Metro,Quitumbe-Labrador,2001,13.2,0.8,0
+T00036,2026-09-01,22,Laborable,Bus urbano,Centro histórico,314,6.2,5.5,0
+T00082,2026-09-03,6,Laborable,Bus urbano,Centro histórico,994,12.3,7.6,0
+T00765,2026-09-22,18,Laborable,Bus urbano,Centro histórico,977,12.4,7.1,0
+T00463,2026-09-14,5,Laborable,Ecovía,Oriental,358,12.6,0.2,0
+T00607,2026-09-17,18,Laborable,,Sur-Norte,1052,10.9,5.4,0
+T00761,2026-09-22,15,Laborable,Bus alimentador,Valle de los Chillos,650,6.4,1.0,0
+T00244,2026-09-07,18,Laborable,Trolebús,Sur-Norte,927,11.8,3.6,2
+T00856,2026-09-25,8,Laborable,Bus alimentador,Valle de los Chillos,871,11.5,2.2,0
+T00570,2026-09-16,19,Laborable,Metro,Quitumbe-Labrador,1805,12.5,6.4,0
+T00635,2026-09-18,17,Laborable,Trolebús,Sur-Norte,972,12.0,1.8,0
+T00120,2026-09-03,20,Laborable,,Centro histórico,,1,3.3,1
+T00221,2026-09-07,6,Laborable,Trolebús,Sur-Norte,886,10.9,2.5,0
+T00003,2026-09-01,7,Laborable,Ecovía,Oriental,1060,9.4,5.0,0
+T00220,2026-09-07,5,LABORABLE,Bus alimentador,Valle de los Chillos,484,14.5,2.1,0
+T00651,2026-09-19,7,Fin de semana,Metro,Quitumbe-Labrador,1077,11.2,4.6,0
+T00010,2026-09-01,11,Laborable,Trolebús,Sur-Norte,318,11.8,2.2,0
+T00835,2026-09-24,17,Laborable,Bus urbano,Centro histórico,1091,10.6,5.2,0
+T00224,2026-09-07,7,Laborable,Ecovía,Oriental,945,10.4,5.3,0
+T00309,2026-09-09,13,Laborable,Ecovía,Oriental,400,7.8,0.1,0
+T00545,2026-09-16,11,Laborable,Trolebús,Sur-Norte,466,9.1,2.3,0
+T00579,2026-09-17,6,Laborable,Ecovía,Oriental,930,6.2,5.7,0
+T00767,2026-09-22,19,Laborable,Bus alimentador,Valle de los Chillos,994,5.8,3.8,0
+T00411,2026-09-12,12,Fin de semana,Trolebús,Sur-Norte,282,4.5,0,0
+T00383,2026-09-11,14,Laborable,Bus urbano,Centro histórico,350,8.3,2.7,0
+T00744,2026-09-22,5,Laborable,Ecovía,Oriental,376,5.2,0,0
+T00242,2026-09-07,16,Laborable,Trolebús,Sur-Norte,527,7.5,0,0
+T00405,2026-09-12,7,Fin de semana,Bus urbano,Centro histórico,691,8.9,6.6,0
+T00797,2026-09-23,19,Laborable,Trolebús,Sur-Norte,1194,13.1,4.8,0
+T00953,2026-09-28,9,Laborable,Bus urbano,Centro histórico,456,5.5,2.6,0
+T00348,2026-09-10,13,Laborable,Trolebús,Sur-Norte,485,1.7,1.2,0
+T00533,2026-09-16,5,Laborable,Ecovía,Oriental,,4.3,4.2,0
+T00814,2026-09-24,10,Laborable,Ecovía,Oriental,477,10.5,4.8,0
+T00693,2026-09-20,15,Fin de semana,Bus alimentador,Valle de los Chillos,189,12.0,2.4,0
+T00978,2026-09-28,20,Laborable,Metro,Quitumbe-Labrador,890,5.5,2.5,0
+T00004,2026-09-01,8,Laborable,Ecovía,Oriental,826,12.6,8.7,1
+T00749,2026-09-22,8,Laborable,Bus alimentador,Valle de los Chillos,950,11.3,2.4,0
+T00979,2026-09-28,21,Laborable,Bus urbano,Centro histórico,614,2.1,0,0
+T00828,2026-09-24,15,Laborable,Trolebús,Sur-Norte,439,9.7,0,0
+T00665,2026-09-19,14,Fin de semana,Trolebús,Sur-Norte,345,7.5,2.4,0
+T00038,2026-09-02,5,Laborable,Bus alimentador,Valle de los Chillos,365,9.3,0.9,0
+T00017,2026-09-01,15,Laborable,Bus alimentador,Valle de los Chillos,408,2.1,0,0
+T00314,2026-09-09,15,Laborable,Metro,Quitumbe-Labrador,722,8.5,3.9,2
+T00616,2026-09-17,22,Laborable,Bus urbano,Centro histórico,408,2.9,,0
+T00018,2026-09-01,15,Laborable,Bus urbano,Centro histórico,459,9.4,3.2,0
+T00604,2026-09-17,16,Laborable,Metro,Quitumbe-Labrador,876,1,1.8,0
+T00388,2026-09-11,16,Laborable,Bus urbano,Centro histórico,421,7.4,2.4,1
+T00709,2026-09-21,7,LABORABLE,Trolebús,Sur-Norte,1006,10.1,3.5,2
+T00285,2026-09-08,18,Laborable,ECOVÍA,Oriental,762,19.1,3.6,0
+T00415,2026-09-12,13,Fin de semana,Bus urbano,Centro histórico,95,6.6,0.6,0
+T00465,2026-09-14,5,Laborable,Bus alimentador,Valle de los Chillos,390,9.2,2.5,0
+T01006,2026-09-29,14,Laborable,Ecovía,Oriental,335,5.0,0,0
+T00796,2026-09-23,18,Laborable,Bus alimentador,Valle de los Chillos,1043,11.5,2.5,0
+T00929,2026-09-27,18,Fin de semana,Trolebús,Sur-Norte,648,9.3,1.4,0
+T00219,2026-09-07,5,Laborable,Metro,Quitumbe-Labrador,818,"1,8",2.6,0
+T00560,2026-09-16,14,Laborable,Bus urbano,Centro histórico,403,6.8,1.3,0
+T00547,2026-09-16,11,Laborable,Metro,Quitumbe-Labrador,952,9.9,1.1,0
+T00505,2026-09-15,9,Laborable,Bus alimentador,Valle de los Chillos,344,14.5,2.7,0
+T00803,2026-09-23,22,Laborable,Metro,Quitumbe-Labrador,1048,10.8,4.8,0
+T00818,2026-09-24,11,Laborable,Metro,Quitumbe-Labrador,914,7.7,,0
+T00183,2026-09-05,19,Fin de semana,Trolebús,Sur-Norte,464,13.7,1.0,0
+T00074,2026-09-02,22,Laborable,Ecovía,Oriental,480,5.3,1.8,0
+T00794,23/09/2026,16,Laborable,Bus urbano,Centro histórico,414,11.5,2.0,0
+T00490,2026-09-14,17,Laborable,Bus urbano,Centro histórico,1014,13.3,3.8,0
+T00880,2026-09-26,8,Fin de semana,Metro,Quitumbe-Labrador,,18.5,2.9,1
+T00284,2026-09-08,18,Laborable,Trolebús,Sur-Norte,919,10.6,2.6,0
+T00447,2026-09-13,14,Fin de semana,Bus urbano,Centro histórico,159,5.7,2.8,1
+T00478,2026-09-14,11,Laborable,Bus alimentador,Valle de los Chillos,563,1.7,6.8,0
+T00985,2026-09-29,6,Laborable,Bus alimentador,Valle de los Chillos,1143,17.2,3.7,0
+T00523,2026-09-15,17,Laborable,Bus alimentador,Valle de los Chillos,959,16.9,5.0,0
+T00600,2026-09-17,15,Laborable,Trolebús,Sur-Norte,,8.5,0.3,0
+T00114,2026-09-03,18,Laborable,Trolebús,Sur-Norte,779,12.6,6.9,0
+T00503,2026-09-15,8,Laborable,Trolebús,Sur-Norte,1140,9.5,0,0
+T00632,2026-09-18,15,Laborable,Ecovía,Oriental,493,5.6,2.7,0
+T00153,2026-09-04,20,Laborable,Metro,Quitumbe-Labrador,873,6.8,1.9,1
+T00552,2026-09-16,12,Laborable,Bus alimentador,Valle de los Chillos,409,14.7,5.2,0
+T00694,2026-09-20,16,Fin de semana,Trolebús,Sur-Norte,330,11.3,0,0
+T00445,2026-09-13,14,Fin de semana,Trolebús,Sur-Norte,159,11.3,2.2,0
+T01043,2026-09-30,11,Laborable,Bus urbano,Centro histórico,335,1,0,1
+T00961,2026-09-28,14,Laborable,Ecovía,Oriental,558,8.4,2.1,0
+T00311,2026-09-09,14,Laborable,Ecovía,Oriental,475,9.8,2.8,0
+T00799,2026-09-23,20,Laborable,Trolebús,Sur-Norte,443,8.9,0.4,0
+T00142,2026-09-04,13,Laborable,Ecovía,Oriental,469,4.9,5.0,0
+T00859,2026-09-25,11,Laborable,Bus alimentador,Valle de los Chillos,95000,6.6,0,0
+T00889,2026-09-26,12,Fin de semana,Ecovía,Oriental,179,12.2,1.3,0
+T00720,2026-09-21,11,laborable,Metro,Quitumbe-Labrador,793,12.5,1.7,0
+T00032,2026-09-01,20,Laborable,Bus alimentador,Valle de los Chillos,481,9.9,0,0
+T00156,2026-09-04,21,Laborable,Bus urbano,Centro histórico,337,6.7,0,0
+T00146,2026-09-04,16,Laborable,Metro,Quitumbe-Labrador,693,4.7,0,0
+T00496,2026-09-14,20,Laborable,Bus urbano,Centro histórico,452,1.9,3.9,1
+T00450,2026-09-13,17,Fin de semana,Bus urbano,Centro histórico,464,13.6,7.6,0
+T01002,2026-09-29,13,Laborable,Ecovía,Oriental,465,8.5,0,0
+T00725,2026-09-21,13,Laborable,Metro,Quitumbe-Labrador,894,7.8,1.5,0
+T00317,2026-09-09,16,Laborable,Bus alimentador,Valle de los Chillos,477,5.0,0.6,0
+T00239,2026-09-07,12,Laborable,Bus alimentador,Valle de los Chillos,576,7.1,0,0
+T00424,2026-09-12,20,Fin de semana,Bus alimentador,Valle de los Chillos,253,3.1,2.5,0
+T00867,2026-09-25,18,Laborable,Bus alimentador,Valle de los Chillos,887,13.0,0.4,0
+T00289,2026-09-08,21,Laborable,Metro,Quitumbe-Labrador,770,5.7,,0
+T00645,2026-09-18,22,Laborable,Metro,Quitumbe-Labrador,765,7.1,2.4,0
+T01025,2026-09-29,22,Laborable,Bus alimentador,Valle de los Chillos,404,11.0,1.6,0
+T00396,2026-09-11,22,Laborable,Ecovía,Oriental,578,10.5,2.6,0
+T01052,2026-09-30,17,Laborable,Metro,Quitumbe-Labrador,2133,11.7,4.3,2
+T00583,2026-09-17,8,Laborable,Trolebús,Sur-Norte,918,11.9,1.8,0
+T00687,2026-09-20,12,Fin de semana,Ecovía,Oriental,91,10.1,0.8,0
+T00942,2026-09-28,5,Laborable,Metro,Quitumbe-Labrador,818,8.2,0,0
+T00389,2026-09-11,17,Laborable,Trolebús,Sur-Norte,1080,10.4,5.0,0
+T00887,2026-09-26,11,Fin de semana,Bus urbano,Centro histórico,336,11.1,2.4,0
+T00829,2026-09-24,16,Laborable,Trolebús,Sur-Norte,417,8.5,0,0
+T00970,2026-09-28,18,Laborable,Trolebús,Sur-Norte,967,10.1,3.5,0
+T01023,2026-09-29,22,Laborable,ecovía,Oriental,526,6.0,1.8,0
+T00857,2026-09-25,10,Laborable, Ecovía,Oriental,408,8.3,0.5,1
+T01034,2026-09-30,8,Laborable,Bus urbano,Centro histórico,1028,12.7,2.7,0
+T00820,2026-09-24,11,Laborable,Bus urbano,Centro histórico,568,9.3,4.2,0
+T00890,2026-09-26,12,Fin de semana,Bus alimentador,Valle de los Chillos,291,4.5,1.8,0
+T01012,2026-09-29,16,LABORABLE,Metro,Quitumbe-Labrador,868,4.6,3.0,0
+T00489,2026-09-14,17,Laborable,Bus alimentador,Valle de los Chillos,1167,11.8,5.0,0
+T00218,2026-09-07,5,Laborable,Ecovía,Oriental,392,8.8,1.7,0
+T00836,2026-09-24,18,Laborable,Ecovía,Oriental,942,14.4,3.7,0
+T00164,2026-09-05,9,Fin de semana,Metro,Quitumbe-Labrador,482,9.3,,0
+T00638,2026-09-18,18,Laborable,Bus alimentador,Valle de los Chillos,998,11.6,1.9,0
+T00578,2026-09-17,5,Laborable,Trolebús,Sur-Norte,520,5.4,1.8,0
+T00697,2026-09-20,17,Fin de semana,bus urbano,Centro histórico,585,12.5,4.2,0
+T00068,2026-09-02,19,Laborable,Trolebús,Sur-Norte,1056,7.6,6.2,0
+T00297,2026-09-09,7,Laborable,Ecovía,Oriental,1069,9.7,2.7,1
+T01009,2026-09-29,15,Laborable,Bus urbano,Centro histórico,349,5.6,0,0
+T00234,2026-09-07,11,Laborable,Ecovía,Oriental,344,6.6,2.1,2
+T00328,2026-09-09,22,Laborable,Trolebús,Sur-Norte,415,5.0,1.1,0
+T00029,2026-09-01,19,Laborable,Bus urbano,Centro histórico,970,17.2,4.9,0
+T00267,2026-09-08,9,Laborable,Metro,Quitumbe-Labrador,937,9.2,1.5,0
+T01054,2026-09-30,18,Laborable,Trolebús,Sur-Norte,978,5.1,4.3,0
+T00449,2026-09-13,16, Fin de semana,Bus alimentador,Valle de los Chillos,255,12.2,2.8,0
+T00675,2026-09-19,17,Fin de semana,Bus urbano,Centro histórico,518,10.7,5.7,0
+T00020,2026-09-01,16,Laborable,Metro,Quitumbe-Labrador,869,8.6,1.9,1
+T00145,2026-09-04,15,Laborable,Metro,Quitumbe-Labrador,837,6.6,0.1,0
+T00598,2026-09-17,14,Laborable,Metro,Quitumbe-Labrador,814,5.3,2.8,0
+T00863,2026-09-25,14,Laborable,Trolebús,Sur-Norte,,11.1,3.0,0
+T00706,2026-09-21,5,Laborable,Metro,Quitumbe-Labrador,763,3.7,0,1
+T00784,2026-09-23,12,Laborable,BUS URBANO,Centro histórico,315,7.2,2.7,0
+T00175,2026-09-05,14,Fin de semana,Bus urbano,Centro histórico,213,7.7,1.2,0
+T00367,2026-09-10,21,Laborable,Trolebús,Sur-Norte,391,7.7,4.2,0
+T00226,2026-09-07,8,Laborable,Trolebús,Sur-Norte,1073,12.9,3.4,0
+T00833,2026-09-24,17,Laborable,Metro,Quitumbe-Labrador,1895,4.4,3.0,0
+T00581,2026-09-17,7,Laborable,ecovía,Oriental,1023,8.9,4.0,0
+T00501,2026-09-15,6,Laborable,Metro,Quitumbe-Labrador,1869,12.3,7.0,0
+T00134,2026-09-04,10,Laborable,Bus urbano,Centro histórico,517,6.6,1.1,0
+T00157,2026-09-04,22,Laborable,Ecovía,Oriental,351,12.1,0.9,0
+T00855,2026-09-25,8,Laborable,Ecovía,Oriental,1073,14.2,5.7,0
+T01029,2026-09-30,7,Laborable,Metro,Quitumbe-Labrador,2094,14.5,4.2,0
+T00103,2026-09-03,13,Laborable,Metro,Quitumbe-Labrador,960,13.0,3.6,0
+T00562,2026-09-16,15,Laborable,Metro,Quitumbe-Labrador,985,4.6,1.9,0
+T00275,2026-09-08,12,Laborable,Bus alimentador,Valle de los Chillos,550,7.7,0.1,0
+T00163,2026-09-05,7,Fin de semana,Ecovía,Oriental,430,13.2,3.8,0
+T00582,2026-09-17,7,Laborable,,Valle de los Chillos,972,14.1,3.4,1
+T00029,2026-09-01,19,Laborable,Bus urbano,Centro histórico,970,17.2,4.9,0
+T00344,2026-09-10,11,Laborable,Ecovía,Oriental,442,1.5,2.3,0
+T00312,2026-09-09,14,Laborable,Bus alimentador,Valle de los Chillos,491,3.8,4.0,1
+T00258,2026-09-08,6,Laborable,Metro,Quitumbe-Labrador,1948,13.3,4.9,1
+T00851,2026-09-25,6,Laborable,Bus urbano,Centro histórico,868,13.7,3.9,0
+T00384,2026-09-11,15,Laborable,Metro,Quitumbe-Labrador,766,6.0,1.7,0
+T00141,2026-09-04,13,Laborable,Trolebús,Sur-Norte,369,7.6,1.9,0
+T00933,2026-09-27,19,Fin de semana,Trolebús,Sur-Norte,400,11.5,5.7,2
+T00356,2026-09-10,16,Laborable,,Centro histórico,518,4.7,4.0,0
+T00923,2026-09-27,15,Fin de semana,Ecovía,Oriental,,8.4,2.7,2
+T00690,2026-09-20,14,Fin de semana,Ecovía,Oriental,219,"11,5",0.0,0
+T00739,2026-09-21,20,Laborable,METRO,Quitumbe-Labrador,927,7.7,1.9,0
+T00634,2026-09-18,16,Laborable,Trolebús,Sur-Norte,421,6.6,2.9,0
+T00795,2026-09-23,17,Laborable,Trolebús,Sur-Norte,888,12.6,4.1,0
+T00888,2026-09-26,12,Fin de semana,Trolebús,Sur-Norte,381,8.1,0,0
+T00838,2026-09-24,19,Laborable,Metro,Quitumbe-Labrador,1965,15.4,3.4,0
+T00552,2026-09-16,12,Laborable,Bus alimentador,Valle de los Chillos,409,14.7,5.2,0
+T00096,2026-09-03,11,Laborable,Trolebús,Sur-Norte,397,9.6,2.1,0
+T00806,2026-09-24,6,Laborable,Ecovía,Oriental,,10.3,2.8,0
+T00187,2026-09-05,22,Fin de semana,Bus urbano,Centro histórico,274,3.5,0,0
+T00421,2026-09-12,17,Fin de semana,Bus alimentador,Valle de los Chillos,521,15.1,5.0,0
+T00786,2026-09-23,13,Laborable,Ecovía,Oriental,135,10.1,0,0
+T00648,2026-09-19,6,Fin de semana,Bus alimentador,Valle de los Chillos,624,12.9,2.8,0
+T00044,2026-09-02,7,Laborable,Bus alimentador,Valle de los Chillos,799,11.0,3.8,0
+T00227,2026-09-07,8,Laborable,Metro,Quitumbe-Labrador,2009,10.3,4.7,0
+T00572,2026-09-16,19,Laborable,Bus urbano,Centro histórico,1094,9.6,3.1,0
+T00527,2026-09-15,20,Laborable,Metro,Quitumbe-Labrador,741,6.5,5.4,0
+T00520,2026-09-15,16,Laborable,Metro,Quitumbe-Labrador,783,5.3,2.8,0
+T00264,2026-09-08,8,Laborable,Ecovía,Oriental,1053,12.5,6.7,0
+T00432,2026-09-13,8,Fin de semana,Bus alimentador,Valle de los Chillos,628,11.5,0.7,0
+T00163,2026-09-05,7,Fin de semana,Ecovía,Oriental,430,13.2,3.8,0
+T00125,2026-09-04,5,Laborable,Bus alimentador,Valle de los Chillos,603,8.5,0.9,0
+T00654,2026-09-19,10,Fin de semana,Trolebús,Sur-Norte,368,9.4,4.2,0
+T00381,2026-09-11,13,Laborable,Ecovía,Oriental,492,4.1,0,1
+T00304,2026-09-09,10,Laborable,Metro,Quitumbe-Labrador,932,5.1,0.2,0
+T00049,2026-09-02,9,Laborable,Trolebús,Sur-Norte,437,1,0,0
+T00878,2026-09-26,6,Fin de semana,Bus alimentador,Valle de los Chillos,682,11.4,3.4,1
+T00993,2026-09-29,9,Laborable,Bus alimentador,Valle de los Chillos,517,3.2,1.3,0
+T00030,2026-09-01,20,Laborable,Trolebús,Sur-Norte,507,7.1,5.8,0
+T00850,2026-09-25,6,Laborable,Trolebús,Sur-Norte,1030,15.9,5.7,0
+T00013,2026-09-01,12,Laborable,Metro,Quitumbe-Labrador,991,6.8,2.3,0
+T00868,2026-09-25,19,Laborable,Ecovía,Oriental,1023,6.9,2.8,0
+T00831,2026-09-24,17,Laborable,Trolebús,Sur-Norte,779,16.8,4.1,0
+T00567,2026-09-16,18,Laborable,Bus alimentador,Valle de los Chillos,1066,11.4,3.5,0
+T00757,2026-09-22,13,laborable,Trolebús,Sur-Norte,456,9.0,0.8,0
+T00358,2026-09-10,17,Laborable,Bus alimentador,Valle de los Chillos,916,13.4,4.8,0
+T00050,2026-09-02,9,Laborable,Ecovía,Oriental,455,5.7,3.8,0
+T00473,2026-09-14,9,Laborable,Bus urbano,Centro histórico,,6.7,0,0
+T00321,2026-09-09,18,Laborable,Bus alimentador,Valle de los Chillos,1051,8.2,3.4,0
+T00380,2026-09-11,12,Laborable,Metro,Quitumbe-Labrador,936,8.5,0,0
+T00780,2026-09-23,10,Laborable,Bus urbano,Centro histórico,282,3.9,1.6,0
+T00866,2026-09-25,17,Laborable,Bus urbano,Centro histórico,1060,13.3,5.8,0
+T00872,2026-09-25,20,Laborable,Trolebús,Sur-Norte,486,4.3,2.1,0
+T00730,2026-09-21,16,Laborable,Bus alimentador,Valle de los Chillos,360,9.9,1.7,0
+T00967,2026-09-28,16,Laborable,Bus urbano,Centro histórico,372,4.0,3.4,0
+T01002,2026-09-29,13,Laborable,Ecovía,Oriental,465,8.5,0,0
+T00647,2026-09-19,5,Fin de semana,Bus urbano,Centro histórico,182,6.8,2.3,0
+T00708,2026-09-21,6,Laborable,Bus alimentador,Valle de los Chillos,895,9.9,5.9,0
+T00024,2026-09-01,18,Laborable,Ecovía,Oriental,1046,11.0,2.9,0
+T00184,05/09/2026,21,Fin de semana,,Quitumbe-Labrador,528,7.4,3.0,0
+T00034,2026-09-01,21,Laborable,Bus alimentador,Valle de los Chillos,522,6.5,1.2,0
+T00561,2026-09-16,15,Laborable,Trolebús,Sur-Norte,360,9.0,1.0,0
+T00844,2026-09-24,21,Laborable,Bus alimentador,Valle de los Chillos,466,11.5,0,0
+T00963,28/09/2026,15,Laborable,Trolebús,Sur-Norte,516,7.8,3.6,0
+T00752,2026-09-22,11,Laborable,Metro,Quitumbe-Labrador,1076,11.7,3.8,0
+T00807,2026-09-24,8,Laborable,Bus alimentador,Valle de los Chillos,916,11.8,1.7,0
+T00022,2026-09-01,17,Laborable,Trolebús,Sur-Norte,927,11.2,1.5,0
+T00468,2026-09-14,7,Laborable,Metro,Quitumbe-Labrador,1953,9.8,2.4,0
+T00129,2026-09-04,9,Laborable,Trolebús,Sur-Norte,372,10.0,4.0,0
+T00745,2026-09-22,6,Laborable,Ecovía,Oriental,971,16.3,1.9,0
+T00296,2026-09-09,6,Laborable,Metro,Quitumbe-Labrador,1944,"10,1",2.8,0
+T00732,2026-09-21,17,Laborable,Bus urbano,Centro histórico,903,13.5,3.2,0
+T00060,2026-09-02,14,Laborable,Metro,Quitumbe-Labrador,894,7.0,1.5,0
+T00201,2026-09-06,13,Fin de semana,Trolebús,Sur-Norte,421,7.7,5.7,0
+T00182,2026-09-05,18,Fin de semana,Bus urbano,Centro histórico,538,7.1,3.4,1
+T00774,2026-09-23,8,Laborable,Bus alimentador,Valle de los Chillos,1133,15.8,5.9,0
+T00229,2026-09-07,9,Laborable,Bus alimentador,Valle de los Chillos,586,6.4,2.9,0
+T00731,2026-09-21,17,Laborable,Bus alimentador,Valle de los Chillos,948,12.0,,1
+T00575,2026-09-16,21,Laborable,Bus urbano,Centro histórico,376,4.9,1.5,0
+T00554,2026-09-16,13,Laborable,Ecovía,Oriental,618,7.5,2.7,0
+T00728,2026-09-21,16,Laborable,Ecovía,Oriental,516,6.0,0,0
+T00301,2026-09-09,9,Laborable,Metro,Quitumbe-Labrador,975,5.5,4.1,0
+T00271,2026-09-08,11,Laborable,Trolebús,Sur-Norte,430,11.4,3.1,0
+T00188,2026-09-06,5,Fin de semana,Trolebús,Sur-Norte,197,7.6,4.3,0
+T00387,2026-09-11,16,Laborable,Bus alimentador,Valle de los Chillos,430,11.2,4.3,0
+T00095,2026-09-03,10,Laborable,Bus urbano,Centro histórico,423,6.6,1.8,0
+T00622,2026-09-18,9,Laborable,Trolebús,Sur-Norte,322,8.5,2.4,0
+T00354,2026-09-10,14,Laborable,Bus urbano,Centro histórico,375,12.2,4.6,0
+T00832,2026-09-24,17,Laborable,Ecovía,Oriental,975,7.4,6.5,0
+T00808,2026-09-24,8,Laborable,Bus urbano,Centro histórico,1075,11.4,1.9,0
+T00140,2026-09-04,12,Laborable,Bus alimentador,Valle de los Chillos,554,2.9,1.5,0
+T00896,2026-09-26,15,Fin de semana,Trolebús,Sur-Norte,178,12.5,5.5,0
+T00553,2026-09-16,12,Laborable,Bus urbano,Centro histórico,243,3.0,1.7,1
+T01045,2026-09-30,13,Laborable,Metro,Quitumbe-Labrador,770,11.4,4.3,0
+T00591,2026-09-17,10,Laborable,Ecovía,Oriental,440,4.3,1.7,1
+T00261,2026-09-08,7,Laborable,,Sur-Norte,1078,4.4,5.2,1
+T00100,2026-09-03,12,Laborable,Metro,Quitumbe-Labrador,932,7.1,2.6,0
+T01030,2026-09-30,7,Laborable,Bus urbano,Centro histórico,1134,18.1,4.3,0
+T00273,2026-09-08,11,Laborable,Bus urbano,Centro histórico,494,4.9,0.4,0
+T00053,2026-09-02,10,Laborable,Bus urbano,Centro histórico,420,9.1,1.8,0
+T00373,2026-09-11,7,Laborable,Metro,Quitumbe-Labrador,1889,15.3,0.0,0
+T00506,2026-09-15,9,Laborable,Bus urbano,Centro histórico,328,2.4,0,0
+T00137,2026-09-04,12,Laborable,Trolebús,Sur-Norte,481,5.7,0.6,0
+T00073,2026-09-02,21,Laborable,Bus urbano,Centro histórico,443,6.4,6.1,1
+T00935,2026-09-27,20,Fin de semana,Trolebús,Sur-Norte,229,1,0,0
+T00451,2026-09-13,18,Fin de semana,Trolebús,Sur-Norte,528,11.5,3.0,0
+T00914,2026-09-27,7,Fin de semana,Bus urbano,Centro histórico,494,9.8,4.9,0
+T00332,2026-09-10,5,Laborable,Bus alimentador,Valle de los Chillos,407,7.3,0,0
+T00950,2026-09-28,8,Laborable,Ecovía,Oriental,1084,7.0,4.9,1
+T00406,2026-09-12,9,Fin de semana,Trolebús,Sur-Norte,148,8.7,0.8,0
+T00871,2026-09-25,19,Laborable,Bus urbano,Centro histórico,1048,8.3,3.8,0
+T00346,2026-09-10,12,Laborable, Ecovía,Oriental,410,3.2,6.7,0
+T00442,2026-09-13,12,Fin de semana,Bus alimentador,Valle de los Chillos,280,6.0,2.8,0
+T00562,2026-09-16,15,Laborable,Metro,Quitumbe-Labrador,985,4.6,1.9,0
+T00033,2026-09-01,21,Laborable,Trolebús,Sur-Norte,408,8.1,,0
+T00110,2026-09-03,15,laborable,Bus urbano,Centro histórico,608,15.2,1.4,0
+T00330,09/09/2026,22,Laborable,Bus urbano,Centro histórico,580,12.0,0,0
+T00884,2026-09-26,10,Fin de semana,Bus alimentador,Valle de los Chillos,287,8.8,4.4,2
+T01016,2026-09-29,18,Laborable,Metro,Quitumbe-Labrador,2056,"13,1",1.7,0
+T00298,2026-09-09,8,Laborable,Metro,Quitumbe-Labrador,1914,15.3,2.7,0
+T00318,2026-09-09,17,Laborable,Trolebús,Sur-Norte,1013,12.9,4.8,0
+T00485,2026-09-14,16,Laborable,Ecovía,Oriental,441,7.8,0,0
+T00606,2026-09-17,17,Laborable,Bus urbano,Centro histórico,1042,14.1,2.0,0
+T00657,2026-09-19,11,Fin de semana,Ecovía,Oriental,338,5.4,1.4,0
+T01024,2026-09-29,22,Laborable,Metro,Quitumbe-Labrador,967,3.4,0,0
+T00202,2026-09-06,13,Fin de semana,Ecovía,Oriental,334,7.4,0,0
+T00556,2026-09-16,13,Laborable,Bus urbano,Centro histórico,490,9.2,2.5,0
+T00649,2026-09-19,7,Fin de semana,Trolebús,Sur-Norte,619,12.4,5.2,0
+T00008,2026-09-01,10,Laborable,Trolebús,Sur-Norte,390,7.6,0.2,0
+T00768,2026-09-22,20,Laborable,Metro,Quitumbe-Labrador,870,5.4,3.8,0
+T00413,2026-09-12,13,Fin de semana,Metro,Quitumbe-Labrador,374,480.0,1.2,0
+T00516,2026-09-15,13,Laborable,Metro,Quitumbe-Labrador,885,10.6,3.5,0
+T00335,2026-09-10,7,Laborable,Bus alimentador,Valle de los Chillos,1032,10.2,1.5,1
+T00359,2026-09-10,17,Laborable,Bus urbano,Centro histórico,1108,10.1,2.2,0
+T00361,2026-09-10,19,Laborable,Trolebús,Sur-Norte,1067,13.5,0.8,0
+T00196,2026-09-06,10,Fin de semana,Bus alimentador,Valle de los Chillos,266,8.7,0,0
+T00931,2026-09-27,18,Fin de semana,Bus alimentador,Valle de los Chillos,478,10.4,2.0,0
+T00179,2026-09-05,17,Fin de semana,Metro,Quitumbe-Labrador,1038,10.8,0,0
+T00148,2026-09-04,17,Laborable,Ecovía,Oriental,1042,10.7,4.1,0
+T00040,2026-09-02,6,Laborable,Metro,Quitumbe-Labrador,1945,10.9,4.4,0
+T00115,2026-09-03,18,Laborable,Ecovía,Oriental,952,12.5,5.1,0
+T00087,2026-09-03,8, Laborable,Metro,Quitumbe-Labrador,1917,"15,1",7.7,0
+T00577,2026-09-16,22,Laborable,Bus alimentador,Valle de los Chillos,477,10.9,1.5,0
+T00662,2026-09-19,13,Fin de semana,Trolebús,Sur-Norte,301,9.9,1.1,0
